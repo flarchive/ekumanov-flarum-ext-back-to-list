@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of ekumanov/flarum-ext-back-to-list.** Not for installation: use [Packagist](https://packagist.org/packages/ekumanov/flarum-ext-back-to-list) or the [upstream repository](https://github.com/ekumanov/flarum-ext-back-to-list).
 
-**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/ekumanov-flarum-ext-back-to-list/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
+**0** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/ekumanov-flarum-ext-back-to-list/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `v1.0.0` | 2026-12-22 | `^2.1` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-back-to-list/tree/archive/v1.0.0) |
+| — | — | — | — |
 
 Catalog entry: [packages/ekumanov-flarum-ext-back-to-list.json](https://github.com/flarchive/archive-index/blob/main/packages/ekumanov-flarum-ext-back-to-list.json)
 
