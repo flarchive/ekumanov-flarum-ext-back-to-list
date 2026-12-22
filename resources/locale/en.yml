@@ -1,0 +1,4 @@
+ekumanov-back-to-list:
+  forum:
+    # Accessible name of the home button in the phone top bar.
+    home_button: Home
