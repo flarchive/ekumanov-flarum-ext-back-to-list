@@ -1,0 +1,28 @@
+{
+    "name": "ekumanov/flarum-ext-back-to-list",
+    "description": "Moves a discussion to the top of the list when you reply to it, and adds a one-tap home button on phones.",
+    "keywords": ["flarum", "extension", "discussion", "list", "navigation", "mobile"],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^2.1",
+        "php": "^8.3"
+    },
+    "authors": [
+        {
+            "name": "ekumanov",
+            "email": "ekumanov@users.noreply.github.com"
+        }
+    ],
+    "extra": {
+        "flarum-extension": {
+            "title": "Back to List",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-home",
+                "backgroundColor": "#3A6EA5",
+                "color": "#fff"
+            }
+        }
+    }
+}

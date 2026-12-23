@@ -1,0 +1,16 @@
+@media @phone {
+  // Core centres the title in a fixed 200px, which the home button would reach
+  // into. js/src/forum/fitTitle.js works out the space between the buttons.
+  .BackToList-fitted #content .App-titleControl {
+    width: auto;
+    inset-inline: var(--back-to-list-start) var(--back-to-list-end);
+    margin-inline: auto;
+
+    > .Button {
+      padding-inline: 5px !important;
+    }
+  }
+  .BackToList-noRoom .Navigation-home {
+    display: none;
+  }
+}
